@@ -15,6 +15,27 @@ After writing a few of these download functions (in the downloads.R file), I've 
 * Look through the metadata and begin to figure out which columns are useful, what the units are, etc.
 * You can use `names(data)` to pull out just the names for each column, which can make it easier to extract just the ones you'd like to keep.
 * Make sure that any meaningless info is removed, and that NAs are in place where data is absent.
+* Some notes about constructing your functions:
+
+        # name your function with the author and year; if there is more than one dataset from a paper, use a, b, c... after the author name/year
+        .jones.2009 <- function(...){
+
+            # read in your data from an internet source
+            data <- read.delim(ft_get_si("E090-184", "PanTHERIA_1-0_WR05_Aug2008.txt", "esa_archives"))
+
+            # do somethings to make the dataset more useful - add in NAs where appropriate, remove meaningless columns, etc
+            for(i in 1:ncol(data))
+                data[data[,i]==-999 | data[,i]=="-999",i] <- NA
+
+            # from the metadata, find units for each column; add in as with c() - sample() is used just in this case
+            units <- sample(c("g","m^2"),length(names(data))-1,TRUE)
+
+            # use the .df.melt() function to add in the data, species name column, and units
+            data <- .df.melt(data, "MSW05_Binomial", units=units)
+
+            # ta-da! data!
+            return(data)
+        }
 
 ### Stream-lining your functions
 
