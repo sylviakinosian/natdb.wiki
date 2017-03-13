@@ -20,4 +20,4 @@ Many of these things might be familiar to you, but I figured it might be useful 
 * When you're ready to merge from the master repository, follow the instructions on [merging an upstream repository into your fork](https://help.github.com/articles/merging-an-upstream-repository-into-your-fork/)
 * This page from GitHub on [collaborating issues and pull requests](https://help.github.com/categories/collaborating-with-issues-and-pull-requests/) has a lot of information to wade through, but can be very helpful with learning how to merge and such.
 
-Remember: when in doubt, ask the Google machine, then ask a person
+**Remember: when in doubt, ask the Google machine, then ask a person**
