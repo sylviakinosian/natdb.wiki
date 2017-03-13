@@ -7,7 +7,7 @@ After writing a few of these download functions (in the downloads.R file), I've 
 * After opening up R, there are a few things you need to load in before running any of the `downloads.R` code:
     * `library(reshape2)`
     * `library(fulltext)`
-    * `source('/path/to/natdb/R/utilities.R')`
+    * `source('/path/to/natdb/R/utility.R')`
 
 * Once you get settled, find a paper to get data from and download to your computer. Then you can open the file in R to have a look at it:
 
